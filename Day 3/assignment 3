@@ -1,0 +1,83 @@
+marks = 70
+attendance = 60
+
+result = marks >= 40 and attendance >= 75
+print(result)
+
+
+print(bool("0"))
+print("g" in"Bengaluru")
+print(5!=6)
+print(not"")
+print(bool(0))
+print(10=="10")
+age = 20
+if age >= 18:
+    print("Adult")
+
+    print(20)
+
+print(bool(0))
+print(bool(""))
+print(bool("0"))
+print(6)
+
+result = False or True and False
+print(result)
+
+
+
+
+final_result = (False or True) and False
+print(final_result)
+
+x = 7
+if x > 10:
+    print("big")
+elif x > 5:
+    print("medium")
+elif x > 3:
+    print("small")
+else:
+    print("tiny")
+
+age = 20
+has_id = False
+print(age >= 18 and has_id)
+
+print(not True)
+
+marks= 72
+if marks>= 75:
+    getattrrade="A" 
+elif marks>=60:
+    grade="B"
+elif marks>=40:
+    grade="C"
+else: 
+    grade="F"
+print(f"Your Marks{marks} : Your grade{grade}")
+print(0)
+
+attendance = 82   
+cgpa = 8.5       
+fee_paid = True   
+if attendance>=75 and cgpa>=8.0:
+    print("Scholarship: Yes")
+else:
+    print("Scholarship: No")
+
+days_late = 9 
+
+if days_late== 0:
+    fine=0
+elif days_late<=7:
+    fine=days_late*2
+else:
+    fine= days_late*5
+    print("Fine: Rs", fine)
+
+
+    
+
+

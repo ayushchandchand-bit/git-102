@@ -1,0 +1,11 @@
+payer = "  aarav sharma  "
+amount = 2499
+print(f"paid Rs {amount:.2f} by {payer.strip().upper()}")
+
+
+title = "  Python Power Up  "
+print(title.strip().lower().replace(" ","-"))
+
+order_id = "SWIGGY7788"
+print("Length:" ,len(order_id))
+print("Last 4:", order_id[6:10])

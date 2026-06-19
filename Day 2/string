@@ -1,0 +1,16 @@
+greeting = "hello"
+name = 'Arjit'
+
+
+print(greeting)
+print(name)
+print("Type of a string =>", type(greeting))
+
+# It's a sunny day
+
+print("It's a sunny day")
+print('he said "hi" to everyone')
+
+#concat - Join strings
+full = name + " " + "is an" + " " + "Ai" + " " + "Enginner"
+print(full)

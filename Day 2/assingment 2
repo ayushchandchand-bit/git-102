@@ -1,0 +1,28 @@
+s = "IRCTC"
+print(s[-3:])
+
+name = "  Aarav  "
+clean = name.strip()
+print(name.upper())
+print(clean)
+
+
+price = 250
+print(f"Total: Rs {price}")
+
+
+
+
+raw = "pRiya"
+print(raw.title())
+
+print(f"Welcome,Priya!")
+
+
+name = "  Aarav  "
+print(name.strip().upper())
+
+
+pnr = "IRCTC2024"
+code = pnr[5:9]
+print(code)

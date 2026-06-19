@@ -1,0 +1,21 @@
+count = 5 
+while count >0:
+    print(count)
+    count-=1
+
+print("Liftoff")
+
+
+total=0
+big_payments = 0
+for amount in (120, 750, 300, 500, 90, 1200):
+    total = total + amount
+
+
+    if amount>=500:
+        big_payments = big_payments + 1
+
+    print("Total: Rs", total)
+    print("Big payments:", big_payments)
+       
+
